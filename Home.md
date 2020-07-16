@@ -1,29 +1,13 @@
-## 亦搜，亦看，亦闻
+# 目录
 
-开源的多站点跨平台阅读器来啦！
+1. [关于亦搜](https://github.com/mabDc/eso_source/wiki/亦搜)
 
-支持多来源的自定义阅读器与播放器。
+2. [规则导入](https://github.com/mabDc/eso_source/wiki/规则导入)
 
-跨平台，支持windows，安卓，ios，macos，windows，不同平台相同体验。
+3. 规则编写
+    
+  - 请求
+  
+    1. [HTTP请求基础](https://github.com/mabDc/eso_source/wiki/HTTP请求基础)
 
-软件还在初期阶段，欢迎任何意见或建议。
-
-ps: 所有内容来自互联网，app本身只是工具，不提供内容。
-
-## 亦搜
-
-多种来源，有发现，可搜索
-
-## 亦看
-
-看文字，看小说，看图片，看壁纸，看漫画，看视频
-
-## 亦闻
-
-听故事，听有声，听音乐，听英语
-
-## 亦你所想，亦你所能
-
-更多功能由君发挥。
-
-更多的期待，更多的选择，待君开发。
+    2. [请求规则](https://github.com/mabDc/eso_source/wiki/HTTP请求基础)
