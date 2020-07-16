@@ -1,5 +1,3 @@
-### HTTP请求
-
 请求包括请求行、请求方法(`GET`、`POST`)，请求头(`headers`)，请求体(`body`)。下面是一个常见的请求，再往下的引用内容是一个说明，来自[HTTP请求消息数据格式详解(请求头,请求行,请求体)](https://blog.csdn.net/qq_40121580/article/details/107349943?%3E)，感兴趣请自行阅读。
 
 ![HTTP请求](https://s1.ax1x.com/2020/07/16/UDgLZj.png)
