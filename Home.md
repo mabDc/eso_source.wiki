@@ -6,7 +6,7 @@
 
 [三 规则编写](规则编写)
 
-  0. [JSONPath与XPath](JSONPath与XPath)
+  0. [JSONPath与XPath语法参考](JSONPath与XPath语法参考)
 
   1. [HTTP请求基础](HTTP请求基础)
 
