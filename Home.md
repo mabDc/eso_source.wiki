@@ -5,7 +5,9 @@
 [二 规则导入](规则导入)
 
 [三 规则编写](规则编写)
-  
+
+  0. [JSONPath与XPath](JSONPath与XPath)
+
   1. [HTTP请求基础](HTTP请求基础)
 
   2. [请求规则](请求规则)
