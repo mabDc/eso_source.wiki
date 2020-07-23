@@ -78,7 +78,7 @@ return 发现.join("\n")
 - `章节名称`填`$.Title`。
 
 - `结果`填入`$.ChapterId`。
-再次抓包找单章阅读地址，是`http://inf.8kana.com/long/readbook`请求数据简化后是`userId=&bookId=13178&chapterId=105436&lastModifyTim=0&system=android`，拼接成完整地址`http://inf.8kana.com/long/readbook&userId=&bookId=13178&chapterId=105436&lastModifyTim=0&system=android`，发现没有数据，仍需要用地址模板处理，用哪个模板处理凭经验，没有经验就一个一个试吧。最终结果规则是：
+再次抓包找单章阅读地址，是`http://inf.8kana.com/long/readbook`请求数据简化后是`userId=&bookId=13178&chapterId=105436&lastModifyTim=0&system=android`，拼接成完整地址`http://inf.8kana.com/long/readbook&userId=&bookId=13178&chapterId=105436&lastModifyTim=0&system=android`，用浏览器打开后发现没有数据，仍需要用地址模板处理，用哪个模板处理凭经验，没有经验就一个一个试吧。最终结果规则是：
 ```js
 $.ChapterId@js:
 (() => {
