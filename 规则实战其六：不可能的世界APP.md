@@ -95,6 +95,7 @@ $.ChapterId@js:
 lastResult表示取上一级也就是发现页取得的结果，书籍id也就是`$.BookId`；result代表前边的刚刚取到的`$.ChapterId`也就是章节id。
 
 # 正文规则
+
 - `地址规则`因为在上面章节规则的结果进行了处理，空着就可以。
 
 -`内容`通过抓包检查数据，填入`$.data.chapters.sections`。
